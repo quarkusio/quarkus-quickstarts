@@ -8,7 +8,6 @@ and Quarkus Security Jakarta Persistence Reactive extension to store your user i
 
 You need a database to store the user identities/roles. Here, we are using [PostgreSQL](https://www.postgresql.org).
 To ease the setup, we have provided a `docker-compose.yml` file which starts a PostgreSQL container and binds the network ports.
-The application then creates the users and their credentials by loading the `data.sql` file on startup.
 
 The database can be started using:
  ```bash
@@ -26,6 +25,10 @@ The application can be started using:
 ```bash
 mvn compile quarkus:dev
 ```  
+
+At startup, the application initializes the `admin` user with password `admin` and role `admin`.
+It generates the password hash through `User.add()` and waits for the reactive transaction to complete.
+The `user` account is created through the API as shown below.
 
 ## Test the application
 
