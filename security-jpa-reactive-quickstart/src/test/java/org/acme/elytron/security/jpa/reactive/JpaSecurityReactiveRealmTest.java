@@ -79,4 +79,15 @@ public class JpaSecurityReactiveRealmTest {
                 .statusCode(HttpStatus.SC_OK)
                 .body(is("user"));
     }
+    @Test
+    @Order(7)
+    void shouldNotAccessAdminWithInvalidPassword() {
+        given()
+                .auth().preemptive().basic("admin", "wrong-password")
+                .when()
+                .get("/api/admin")
+                .then()
+                .statusCode(HttpStatus.SC_UNAUTHORIZED);
+    }
+
 }
