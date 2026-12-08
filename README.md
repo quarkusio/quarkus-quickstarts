@@ -116,7 +116,6 @@ See [CONTRIBUTING](CONTRIBUTING.md) for how to build these examples.
 * [Stork Dns](./stork-dns-quickstart): How to discover and select services with DNS
 * [Validation with Hibernate Validator](./validation-quickstart): How to use Hibernate Validator/Bean Validation in your REST services
 * [Using Vert.x](./vertx-quickstart): How to use the Vert.x extension
-* [Using Web Sockets](./websockets-quickstart): Demonstrate how to use web sockets and serve static assets
 * [Context Propagation](./context-propagation): Demonstrate how to use context propagation in your reactive applications
 * [Funqy HTTP](./funqy-quickstarts/funqy-http-quickstart): Funqy functions as HTTP/REST endpoints
 * [Funqy AWS Lambda](./funqy-quickstarts/funqy-amazon-lambda-quickstart): Funqy functions as deployed to AWS Lambda
