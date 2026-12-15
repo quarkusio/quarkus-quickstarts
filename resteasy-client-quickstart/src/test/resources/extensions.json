@@ -10,8 +10,8 @@
       "services",
       "web-client"
     ],
-    "name": "REST Client Classic",
-    "shortName": "REST Client Classic"
+    "name": "REST Client",
+    "shortName": "REST Client"
   },
   {
     "id": "io.quarkus:quarkus-resteasy",
